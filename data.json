@@ -1,0 +1,13 @@
+{
+  "posts": [
+    {
+      "id": "be4a9d2e-2850-410a-8815-137f4b2e2399",
+      "nickname": "John Doe",
+      "content": "My car broke down in the rain and then I was fired by my boss over a text message.",
+      "score": 45,
+      "verdict": "Mildly annoying. Mostly you're just whining.",
+      "sucksCount": 1,
+      "createdAt": "2026-03-14T01:00:36.550Z"
+    }
+  ]
+}
